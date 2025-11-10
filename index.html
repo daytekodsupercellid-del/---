@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти — ElectroShop</title>
+  <style>
+    body{font-family:Arial,sans-serif;background:#f5f5f5;margin:0;}
+    header,footer{background:#0a4fa3;color:white;text-align:center;padding:15px;}
+    .about,.contact{background:white;max-width:800px;margin:30px auto;padding:20px;border-radius:10px;box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+    form{display:flex;flex-direction:column;gap:10px;margin-top:10px;}
+    input,textarea,button{padding:10px;border:1px solid #ccc;border-radius:6px;}
+    button{background:#0a4fa3;color:white;font-weight:bold;cursor:pointer;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Контакти</h1>
+  <nav>
+    <a href="index.html" style="color:white;">Головна</a> |
+    <a href="catalog.html" style="color:white;">Каталог</a>
+  </nav>
+</header>
+
+<section class="about">
+  <h2>Про нас</h2>
+  <p>ElectroShop — сучасний онлайн-магазин, де ви знайдете електроніку від провідних брендів світу. Ми працюємо по всій Україні, надаючи швидку доставку та якісне обслуговування.</p>
+</section>
+
+<section class="contact">
+  <h2>Зворотній зв’язок</h2>
+  <p>Залиште свої дані, і ми зв’яжемося з вами найближчим часом:</p>
+  <form onsubmit="showMsg(event)">
+    <input type="text" placeholder="Ваше ім’я" required>
+    <input type="tel" placeholder="+380..." required>
+    <textarea placeholder="Ваше питання"></textarea>
+    <button type="submit">Надіслати</button>
+  </form>
+  <p id="msg" style="color:green;display:none;">✅ Дякуємо! Ми вам зателефонуємо.</p>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Google_Maps_logo_2020.svg" width="100" style="margin-top:20px;">
+</section>
+
+<footer>
+  <p>&copy; 2025 ElectroShop — Контакти</p>
+</footer>
+
+<script>
+  function showMsg(e){
+    e.preventDefault();
+    document.getElementById('msg').style.display='block';
+    e.target.reset();
+  }
+</script>
+
+</body>
+</html>
